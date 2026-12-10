@@ -22,7 +22,7 @@ script = ExtResource("1_aye2m")
 pause_menu_packed = ExtResource("4_p6u55")
 focused_viewport = NodePath("../ViewportContainer/ConfigurableSubViewport")
 
-[node name="LevelLoader" type="Node" parent="." unique_id=1047451806 node_paths=PackedStringArray("level_container", "level_loading_screen")]
+[node name="LevelLoader" type="Node" parent="." unique_id=1047451806 node_paths=PackedStringArray("level_container")]
 script = ExtResource("4_eohys")
 level_container = NodePath("../ViewportContainer/ConfigurableSubViewport")
 
